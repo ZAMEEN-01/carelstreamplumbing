@@ -1,0 +1,3 @@
+import type { MetadataRoute } from "next";
+const base="https://carolstreamsumppump.com";
+export default function sitemap():MetadataRoute.Sitemap {const paths=["/","/sump-pump-services/","/basement-plumbing/","/sewage-ejector-pump-repair/","/sewage-ejector-pump-replacement/","/sewage-ejector-pump-installation/","/basement-bathroom-plumbing/","/basement-backwater-valve-installation/","/about-us/","/contact-us/","/service-areas/","/privacy-policy/"];return paths.map(path=>({url:base+path,changeFrequency:"monthly",priority:path==="/" ? 1 : .7}));}
