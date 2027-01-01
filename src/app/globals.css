@@ -19,3 +19,14 @@
 
 /* Basement plumbing services section illustration */
 .services-illustration{width:100%;height:210px;overflow:hidden;margin:-10px 0 24px;border:1px solid var(--line);background:#eaf0ef}.services-illustration img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}@media(max-width:650px){.services-illustration{height:145px;margin:0 0 18px}}
+
+/* Homepage service cards with relevant service photography */
+.service-card{padding:0;overflow:hidden;min-height:0;display:flex;flex-direction:column}
+.service-card-image{display:block;width:100%;height:168px;overflow:hidden;background:#e8eeee}
+.service-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.service-card:hover .service-card-image img{transform:scale(1.045)}
+.service-card-body{padding:19px 22px 22px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.service-card-body .service-card-top{width:100%}
+.service-card-body h3{margin:14px 0 8px}
+.service-card-body p{flex:1}
+@media(max-width:650px){.service-card-image{height:190px}.service-card-body{padding:18px 20px 20px}}
