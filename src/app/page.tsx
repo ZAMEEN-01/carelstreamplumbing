@@ -6,7 +6,7 @@ const services = [
   ["Sump Pump Installation","/sump-pump-services/installation/","Plan a sump basin and pump setup around your basement and drainage conditions.","03","/images/sump-pump-installation.svg","Technicians installing a sump pump in a basement pit"],
   ["Sewage Ejector Pump","/basement-plumbing/sewage-ejector-pump-repair/","Repair, replacement and installation information for below-grade wastewater systems.","04","/images/sewage-ejector-pump.svg","Sewage ejector pump inside a sealed basement basin"],
   ["Basement Bathroom Plumbing","/basement-plumbing/basement-bathroom-plumbing/","Plan drainage, venting and wastewater removal for a basement bathroom.","05","/images/basement-bathroom-plumbing.svg","Basement bathroom fixtures connected to a sewage lifting pump"],
-  ["Backwater Valve","/basement-plumbing/basement-backwater-valve-installation/","Understand backwater protection and installation considerations for your property.","06","/images/backwater-valve.svg","Cutaway diagram of a backwater valve preventing sewer backflow"]
+  ["Backwater Valve","/basement-plumbing/basement-backwater-valve-installation/","Understand backwater protection and installation considerations for your property.","06","https://furnaceking.ca/wp-content/uploads/2026/11/backwater-valve-basement-flood-protection-inline-1.jpg","Cutaway diagram of a backwater valve preventing sewer backflow"]
 ];
 const faqs = [
  ["What does a sump pump do?","A sump pump moves groundwater collected in a sump basin away from your home's foundation. The correct pump and discharge setup depend on the property's conditions."],
