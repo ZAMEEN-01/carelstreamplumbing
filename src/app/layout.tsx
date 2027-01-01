@@ -1,12 +1,4 @@
-import type { Metadata } from "next";
-import "./globals.css";
-export const metadata: Metadata = {
-  metadataBase: new URL("https://carolstreamsumppump.com"),
-  title: { default: "Sump Pump Services in Carol Stream, IL | Carol Stream Sump Pump", template: "%s | Carol Stream Sump Pump" },
-  description: "Explore sump pump and basement plumbing services in Carol Stream, Illinois. Request information about pump repair, replacement, installation and basement plumbing.",
-  alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "en_US", siteName: "Carol Stream Sump Pump", url: "https://carolstreamsumppump.com" }
-};
-export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) {
- return <html lang="en-US"><body>{children}</body></html>;
-}
+import type {Metadata,Viewport} from "next";import "./globals.css";
+export const metadata:Metadata={metadataBase:new URL("https://carolstreamsumppump.com"),title:{default:"Sump Pump Services in Carol Stream, IL | Carol Stream Sump Pump",template:"%s | Carol Stream Sump Pump"},description:"Explore sump pump repair, replacement and installation plus basement plumbing information for Carol Stream, Illinois. Confirm service coverage with a qualified local contractor.",applicationName:"Carol Stream Sump Pump",alternates:{canonical:"/"},robots:{index:true,follow:true,googleBot:{index:true,follow:true,"max-image-preview":"large","max-snippet":-1,"max-video-preview":-1}},openGraph:{type:"website",locale:"en_US",siteName:"Carol Stream Sump Pump",url:"https://carolstreamsumppump.com",title:"Sump Pump & Basement Plumbing in Carol Stream, IL",description:"Homeowner information about sump pump services and basement plumbing in Carol Stream, Illinois."},twitter:{card:"summary_large_image",title:"Carol Stream Sump Pump",description:"Sump pump and basement plumbing information for Carol Stream, IL."}};
+export const viewport:Viewport={width:"device-width",initialScale:1,themeColor:"#172f42"};
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en-US"><body>{children}</body></html>}
