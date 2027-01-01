@@ -1,7 +1,7 @@
 import Link from "next/link";
 import HeroLeadForm from "./hero-lead-form";
 const services = [
-  ["Sump Pump Repair","/sump-pump-services/repair/","Troubleshoot pump failures, noisy operation, float switches and discharge problems.","01","/images/sump-pump-repair.svg","Technician servicing a sump pump in a basement"],
+  ["Sump Pump Repair","/sump-pump-services/repair/","Troubleshoot pump failures, noisy operation, float switches and discharge problems.","01","/images/Sump%20Pump%20Repair%20in%20Carol%20Stream,%20IL.webp","Professional plumber repairing a residential sump pump in a basement in Carol Stream, IL"],
   ["Sump Pump Replacement","/sump-pump-services/replacement/","Review replacement options when an existing pump is worn, unreliable or undersized.","02","/images/sump-pump-replacement.svg","Installed sump pump and backup system in a basement"],
   ["Sump Pump Installation","/sump-pump-services/installation/","Plan a sump basin and pump setup around your basement and drainage conditions.","03","/images/sump-pump-installation.svg","Technicians installing a sump pump in a basement pit"],
   ["Sewage Ejector Pump","/basement-plumbing/sewage-ejector-pump-repair/","Repair, replacement and installation information for below-grade wastewater systems.","04","/images/sewage-ejector-pump.svg","Sewage ejector pump inside a sealed basement basin"],
