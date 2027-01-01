@@ -1,12 +1,12 @@
 import Link from "next/link";
 import HeroLeadForm from "./hero-lead-form";
 const services = [
-  ["Sump Pump Repair","/sump-pump-services/repair/","Troubleshoot pump failures, noisy operation, float switches and discharge problems.","01","https://plumberyorktoronto.ca/_assets/sump%20pump.BWV8JxUU_10Q72c.webp","Technician servicing a sump pump in a basement"],
-  ["Sump Pump Replacement","/sump-pump-services/replacement/","Review replacement options when an existing pump is worn, unreliable or undersized.","02","https://dryspacewaterproofing.ca/images/service-sump-pump.webp","Installed sump pump and backup system in a basement"],
-  ["Sump Pump Installation","/sump-pump-services/installation/","Plan a sump basin and pump setup around your basement and drainage conditions.","03","https://buzzexcavation.com/photo/buzzexcavation-com/sump-pump-installation-lgv2-1be156-1.jpg","Technicians installing a sump pump in a basement pit"],
-  ["Sewage Ejector Pump","/basement-plumbing/sewage-ejector-pump-repair/","Repair, replacement and installation information for below-grade wastewater systems.","04","https://images.thdstatic.com/productImages/04d543e1-e6db-4684-9244-2d3c7cfe0673/svn/superior-pump-septic-pumps-93020u-31_600.jpg","Sewage ejector pump inside a sealed basement basin"],
-  ["Basement Bathroom Plumbing","/basement-plumbing/basement-bathroom-plumbing/","Plan drainage, venting and wastewater removal for a basement bathroom.","05","https://static.ezermester.hu/Ezermester-print/2019/11/szennyviz/0.jpg","Basement bathroom fixtures connected to a sewage lifting pump"],
-  ["Backwater Valve","/basement-plumbing/basement-backwater-valve-installation/","Understand backwater protection and installation considerations for your property.","06","https://www.homeowner.ca/_next/image?q=75&url=https%3A%2F%2Fcdn.homeowner.ca%2Fbackwater-valves%2F3b22ff97-f6e5-4eb6-afa3-ccf911727a3f%2Fdiagram-of-backwater-valve-function.webp&w=3840","Cutaway diagram of a backwater valve preventing sewer backflow"]
+  ["Sump Pump Repair","/sump-pump-services/repair/","Troubleshoot pump failures, noisy operation, float switches and discharge problems.","01","/images/sump-pump-repair.svg","Technician servicing a sump pump in a basement"],
+  ["Sump Pump Replacement","/sump-pump-services/replacement/","Review replacement options when an existing pump is worn, unreliable or undersized.","02","/images/sump-pump-replacement.svg","Installed sump pump and backup system in a basement"],
+  ["Sump Pump Installation","/sump-pump-services/installation/","Plan a sump basin and pump setup around your basement and drainage conditions.","03","/images/sump-pump-installation.svg","Technicians installing a sump pump in a basement pit"],
+  ["Sewage Ejector Pump","/basement-plumbing/sewage-ejector-pump-repair/","Repair, replacement and installation information for below-grade wastewater systems.","04","/images/sewage-ejector-pump.svg","Sewage ejector pump inside a sealed basement basin"],
+  ["Basement Bathroom Plumbing","/basement-plumbing/basement-bathroom-plumbing/","Plan drainage, venting and wastewater removal for a basement bathroom.","05","/images/basement-bathroom-plumbing.svg","Basement bathroom fixtures connected to a sewage lifting pump"],
+  ["Backwater Valve","/basement-plumbing/basement-backwater-valve-installation/","Understand backwater protection and installation considerations for your property.","06","/images/backwater-valve.svg","Cutaway diagram of a backwater valve preventing sewer backflow"]
 ];
 const faqs = [
  ["What does a sump pump do?","A sump pump moves groundwater collected in a sump basin away from your home's foundation. The correct pump and discharge setup depend on the property's conditions."],
